@@ -1,0 +1,6 @@
+{
+  "name": "GTA Mini 3D - Abnub City",
+  "description": "لعبة عالم مفتوح ثلاثية الأبعاد في مدينة أبنوب — اركب السيارات، اجمع الأموال، واهرب من الشرطة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
